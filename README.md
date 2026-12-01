@@ -1,6 +1,4 @@
-Вот готовый `README.md`, в который включено описание проекта, инструкция по запуску/деплою и твой полный оригинальный запрос:
 
-```markdown
 # THE MUSEUM OF ALMOST
 
 **A museum of everything that could have been.**
